@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: rgba(219,234,254,0.4); }
+::-webkit-scrollbar-thumb { background: rgba(59,130,246,0.35); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(37,99,235,0.55); }
+
+html { scroll-behavior: smooth; }
+textarea { resize: none; }
+
+/* Message fade in */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.msg-in { animation: fadeInUp 0.3s ease; }
+
+/* Typing dots */
+.dot1 { animation: bounce 1.2s infinite 0ms; }
+.dot2 { animation: bounce 1.2s infinite 200ms; }
+.dot3 { animation: bounce 1.2s infinite 400ms; }
